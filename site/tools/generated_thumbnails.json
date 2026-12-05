@@ -1,0 +1,259 @@
+{
+  "tool": "Built-in image_gen",
+  "created": "2026-12-04",
+  "description": "AI-generated concept illustrations based on project descriptions, for projects without screenshots. Existing project images are unchanged.",
+  "assets": [
+    {
+      "id": "passes",
+      "title": "Satellite Pass Explorer",
+      "image": "projects/img/generated/passes.jpg",
+      "thumbnail": "site/img/thumbs/passes.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Satellite Pass Explorer\". Primary request: A detailed Earth globe with satellite orbital tracks, a small satellite overhead, and a highlighted ground-pass arc over a map. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained green highlights matching the geospatial project category. Landscape composition, 8:5 aspect ratio, one clear central focal scene, recognizable at 512x320, safe margins for cropping. No title, no logos, no watermark, no fabricated application screenshot. This is a concept illustration of the project."
+    },
+    {
+      "id": "ornatrix",
+      "title": "Ornatrix Hair Plugin",
+      "image": "projects/img/generated/ornatrix.jpg",
+      "thumbnail": "site/img/thumbs/ornatrix.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Ornatrix Hair Plugin\". Primary request: A close-up 3D character head with groomed flowing hair, visible guide curves and hair strand controls beside the finished groom. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene, recognizable at 512x320, safe margins for cropping. No title, no logos, no watermark, no fabricated application screenshot. This is a concept illustration of the project."
+    },
+    {
+      "id": "ar-car-config",
+      "title": "AR Car Configurator",
+      "image": "projects/img/generated/ar-car-config.jpg",
+      "thumbnail": "site/img/thumbs/ar-car-config.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"AR Car Configurator\". Primary request: A tablet viewing a realistic sports car placed on an augmented-reality floor marker, with small color swatches beside the car. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained warm gold highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene, recognizable at 512x320, safe margins for cropping. No title, no logos, no watermark, no fabricated application screenshot. This is a concept illustration of the project."
+    },
+    {
+      "id": "virtual-expo",
+      "title": "Virtual Expo",
+      "image": "projects/img/generated/virtual-expo.jpg",
+      "thumbnail": "site/img/thumbs/virtual-expo.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Virtual Expo\". Primary request: A spacious interactive 3D exhibition hall with several booths, display screens and visitors walking through the aisles. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained warm gold highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene, recognizable at 512x320, safe margins for cropping. No title, no logos, no watermark, no fabricated application screenshot. This is a concept illustration of the project."
+    },
+    {
+      "id": "mdp-grid",
+      "title": "AI MDP Grid World",
+      "image": "projects/img/generated/mdp-grid.jpg",
+      "thumbnail": "site/img/thumbs/mdp-grid.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"AI MDP Grid World\". Primary request: An isometric square grid world with walls and obstacles, a small agent, a clear glowing shortest path leading to a goal tile. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained cyan highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene, recognizable at 512x320, safe margins for cropping. No title, no logos, no watermark, no fabricated application screenshot. This is a concept illustration of the project."
+    },
+    {
+      "id": "physics2d",
+      "title": "2D Physics Engine",
+      "image": "projects/img/generated/physics2d.jpg",
+      "thumbnail": "site/img/thumbs/physics2d.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"2D Physics Engine\". Primary request: A crisp physics sandbox with circles and polygons bouncing and stacking on platforms, faint vector arrows indicating motion and contact points. Style: polished detailed 3D editorial illustration on a dark navy studio background with restrained warm orange highlights matching its rendering portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "outline-shader",
+      "title": "Outline Shader",
+      "image": "projects/img/generated/outline-shader.jpg",
+      "thumbnail": "site/img/thumbs/outline-shader.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Outline Shader\". Primary request: A sculptural cluster of simple 3D objects including a sphere, torus and faceted model rendered with striking clean outline and edge shading. Style: polished detailed 3D editorial illustration on a dark navy studio background with restrained warm orange highlights matching its rendering portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "arle-control",
+      "title": "ARLE: Control Systems",
+      "image": "projects/img/generated/arle-control.jpg",
+      "thumbnail": "site/img/thumbs/arle-control.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"ARLE: Control Systems\". Primary request: An augmented reality engineering workbench: movable pole markers on a complex plane and a floating smooth system response curve next to it. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "arle-cro",
+      "title": "ARLE: Oscilloscope Lab",
+      "image": "projects/img/generated/arle-cro.jpg",
+      "thumbnail": "site/img/thumbs/arle-cro.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"ARLE: Oscilloscope Lab\". Primary request: A virtual oscilloscope showing a clear sinusoidal waveform with an Arduino board and a physical rotary knob controlling the signal. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "vidyutar",
+      "title": "VidyutAR",
+      "image": "projects/img/generated/vidyutar.jpg",
+      "thumbnail": "site/img/thumbs/vidyutar.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"VidyutAR\". Primary request: An augmented reality electronics lesson with a battery, switch and glowing light bulb hovering above three printed marker cards, connected in a closed circuit. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "visual-physics",
+      "title": "Visual Physics",
+      "image": "projects/img/generated/visual-physics.jpg",
+      "thumbnail": "site/img/thumbs/visual-physics.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Visual Physics\". Primary request: An educational augmented reality scene with a small DC motor, a horseshoe magnet and luminous magnetic field lines showing the physics around it. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "embedar",
+      "title": "EmbedAR",
+      "image": "projects/img/generated/embedar.jpg",
+      "thumbnail": "site/img/thumbs/embedar.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"EmbedAR\". Primary request: An augmented reality embedded systems lesson: a microcontroller board, input sensor and lit output LED connected by floating signal-flow paths. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "edugeo",
+      "title": "EduGeo",
+      "image": "projects/img/generated/edugeo.jpg",
+      "thumbnail": "site/img/thumbs/edugeo.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"EduGeo\". Primary request: An augmented reality geometry lesson with a cube, cone and sphere hovering over a notebook, precise dimension guides and transparent construction planes. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "jadoo",
+      "title": "Jadoo: AR Magic Book",
+      "image": "projects/img/generated/jadoo.jpg",
+      "thumbnail": "site/img/thumbs/jadoo.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Jadoo: AR Magic Book\". Primary request: An open children's book on a table with a welcoming miniature 3D everyday park scene emerging from its pages, gentle colorful storybook forms. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "ghoomar",
+      "title": "GhoomAR",
+      "image": "projects/img/generated/ghoomar.jpg",
+      "thumbnail": "site/img/thumbs/ghoomar.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"GhoomAR\". Primary request: A mobile augmented reality heritage guide: a smartphone frames a richly detailed Indian historic sandstone monument with floating reconstruction overlays. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "arithomatics",
+      "title": "Arith-o-Matics",
+      "image": "projects/img/generated/arithomatics.jpg",
+      "thumbnail": "site/img/thumbs/arithomatics.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Arith-o-Matics\". Primary request: A playful educational math game with colorful counting blocks, geometric number tiles and a balanced arithmetic puzzle on a clean tabletop. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "ar-doodling",
+      "title": "AR Doodling",
+      "image": "projects/img/generated/ar-doodling.jpg",
+      "thumbnail": "site/img/thumbs/ar-doodling.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"AR Doodling\". Primary request: A smartphone framing a vivid freehand 3D ribbon doodle suspended in space over a desk, clear depth and continuous spatial drawing strokes. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained violet highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "ohms-law",
+      "title": "Ohm's Law Interactive",
+      "image": "projects/img/generated/ohms-law.jpg",
+      "thumbnail": "site/img/thumbs/ohms-law.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Ohm's Law Interactive\". Primary request: An interactive circuit lesson with a battery, adjustable resistor and ammeter, a glowing current path and a small voltage-current graph. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained pink highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "max-plugin",
+      "title": "3ds Max Tools",
+      "image": "projects/img/generated/max-plugin.jpg",
+      "thumbnail": "site/img/thumbs/max-plugin.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"3ds Max Tools\". Primary request: A 3D mesh editing tool concept showing a polygonal model with highlighted n-gon faces beside a tidy batch-renaming file panel without readable text. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "creature-rigs",
+      "title": "Creature Rigs",
+      "image": "projects/img/generated/creature-rigs.jpg",
+      "thumbnail": "site/img/thumbs/creature-rigs.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Creature Rigs\". Primary request: Three stylized 3D rigged sea creatures: a shark, octopus and seahorse, with subtle colorful animation control curves and a studio backdrop. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "pgimer",
+      "title": "PGIMER Medical Animation",
+      "image": "projects/img/generated/pgimer.jpg",
+      "thumbnail": "site/img/thumbs/pgimer.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"PGIMER Medical Animation\". Primary request: A clean non-graphic medical 3D cutaway of the upper airway showing a small plastic pen cap in the windpipe and a slender retrieval tool approaching it, educational clinical rendering. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "pig-dance",
+      "title": "Suckle Pig Dance",
+      "image": "projects/img/generated/pig-dance.jpg",
+      "thumbnail": "site/img/thumbs/pig-dance.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Suckle Pig Dance\". Primary request: A charming stylized 3D pig character in a dance pose with animation rig controls, a few playful soft noodle-like dynamic props, clean studio backdrop. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "fluid-device",
+      "title": "Fluid Measuring Device",
+      "image": "projects/img/generated/fluid-device.jpg",
+      "thumbnail": "site/img/thumbs/fluid-device.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail for \"Fluid Measuring Device\". Primary request: A precise industrial product visualization of a fuel-flow measuring device with an inline meter, transparent section showing a turbine flow sensor, metal pipe fittings and a digital readout without text. Style: polished detailed 3D editorial illustration on a dark navy studio background, restrained neutral silver and cool blue highlights matching its portfolio category. Landscape 8:5 composition, clear central focal scene recognizable at 512x320, safe margins for cropping. No title, logos or watermark; no fabricated application screenshot. Concept illustration of the described project."
+    },
+    {
+      "id": "stellarrush",
+      "title": "StellarRush",
+      "image": "projects/img/generated/stellarrush.jpg",
+      "thumbnail": "site/img/thumbs/stellarrush.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"StellarRush\". Subject: A vertically scrolling arcade space shooter, one small player spaceship below enemy ships and bright projectile trails, stylized 2D sprite-like objects with explosion effects. Polished 3D editorial concept illustration on a dark navy background with restrained pink accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "webgpu-game",
+      "title": "WebGPU Space Shooter",
+      "image": "projects/img/generated/webgpu-game.jpg",
+      "thumbnail": "site/img/thumbs/webgpu-game.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"WebGPU Space Shooter\". Subject: A browser graphics game concept: a small spaceship dodging rocky meteors and firing energy bullets over a scrolling starfield, glowing post-processing effects, cinematic top-down view. Polished 3D editorial concept illustration on a dark navy background with restrained orange accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "unity-geometry",
+      "title": "Procedural Geometry in Unity",
+      "image": "projects/img/generated/unity-geometry.jpg",
+      "thumbnail": "site/img/thumbs/unity-geometry.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Procedural Geometry in Unity\". Subject: A procedural mesh study: one textured square quad with four visible vertex markers and two triangular faces, alongside a segmented wireframe ring and mesh coordinate axes. Polished 3D editorial concept illustration on a dark navy background with restrained orange accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "opencv-tracking",
+      "title": "OpenCV Ball Tracking",
+      "image": "projects/img/generated/opencv-tracking.jpg",
+      "thumbnail": "site/img/thumbs/opencv-tracking.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"OpenCV Ball Tracking\". Subject: A bright green ball on a desk observed by a small webcam, a clean tracking circle and centroid crosshair around the ball, a faint motion trail, and a connected 2D cursor display. Polished 3D editorial concept illustration on a dark navy background with restrained cyan accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "portfolio-universe",
+      "title": "Interactive 3D Portfolio",
+      "image": "projects/img/generated/portfolio-universe.jpg",
+      "thumbnail": "site/img/thumbs/portfolio-universe.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Interactive 3D Portfolio\". Subject: A miniature galaxy of floating project-image cards arranged around colored wireframe spheres, beside an exploded V6 engine model and a curved ribbon of particles, thoughtful 3D graphics portfolio concept. Polished 3D editorial concept illustration on a dark navy background with restrained orange and cyan accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "cico",
+      "title": "CiCo Calorie Tracker",
+      "image": "projects/img/generated/cico.jpg",
+      "thumbnail": "site/img/thumbs/cico.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"CiCo Calorie Tracker\". Subject: A mobile calorie-tracking concept, phone with simplified food intake and activity charts, an apple and walking shoes beside it, no readable interface text, clear daily energy balance idea. Polished 3D editorial concept illustration on a dark navy background with restrained pink accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "counter-rotation",
+      "title": "Counter-Rotation Mechanics",
+      "image": "projects/img/generated/counter-rotation.jpg",
+      "thumbnail": "site/img/thumbs/counter-rotation.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Counter-Rotation Mechanics\". Subject: Two adjacent intermeshing metal gears with clear opposing circular direction arrows, a precisely rendered mechanical animation study on a dark studio workbench. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "scanner",
+      "title": "Scanner Model",
+      "image": "projects/img/generated/scanner.jpg",
+      "thumbnail": "site/img/thumbs/scanner.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Scanner Model\". Subject: A polished compact scanning device presented as a 3D product modeling study, carefully modeled housing, subtle wireframe inset revealing topology, soft studio lighting; conceptual scanner form, no brand marks. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "video-template",
+      "title": "Dynamic Presentation Template",
+      "image": "projects/img/generated/video-template.jpg",
+      "thumbnail": "site/img/thumbs/video-template.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Dynamic Presentation Template\". Subject: A cinematic arrangement of layered presentation slides with geometric image placeholders, a flowing wipe transition sweeping between frames, concept for a dynamic Flash presentation generator. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "home-automation",
+      "title": "Raspberry Pi Home Automation",
+      "image": "projects/img/generated/home-automation.jpg",
+      "thumbnail": "site/img/thumbs/home-automation.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Raspberry Pi Home Automation\". Subject: A Raspberry Pi board and small sensors linked visually to a phone and a glowing household lamp, a miniature room showing remote device control. Polished 3D editorial concept illustration on a dark navy background with restrained cyan accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "train-ad",
+      "title": "Train Mechanics & Lighting",
+      "image": "projects/img/generated/train-ad.jpg",
+      "thumbnail": "site/img/thumbs/train-ad.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Train Mechanics & Lighting\". Subject: A precise train wheel and mechanical linkage rig in the foreground with a warmly lit passenger train interior visible behind it, technical animation and lighting portfolio concept. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "arena-website",
+      "title": "Arena Animation Website",
+      "image": "projects/img/generated/arena-website.jpg",
+      "thumbnail": "site/img/thumbs/arena-website.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Arena Animation Website\". Subject: A polished animation-school website concept displayed on a desktop monitor, colorful film and animation imagery, simple page blocks and subtle interactive transitions, no text or actual school logo. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    },
+    {
+      "id": "wikihow-instructions",
+      "title": "Instructional Illustrations",
+      "image": "projects/img/generated/wikihow-instructions.jpg",
+      "thumbnail": "site/img/thumbs/wikihow-instructions.jpg",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio thumbnail for \"Instructional Illustrations\". Subject: A sequence of three clear editorial instructional illustrations of hands assembling a simple household shelf, helpful visual step-by-step layout, clean approachable drawn style. Polished 3D editorial concept illustration on a dark navy background with restrained silver and blue accents, visually consistent with a graphics engineer's portfolio. Landscape 8:5 composition, central subject, safe margins and clear forms recognizable at 512x320. No title, no logos, no watermark. This is a concept illustration, not a fabricated project screenshot; do not imply additional software features."
+    }
+  ]
+}

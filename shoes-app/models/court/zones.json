@@ -1,0 +1,44 @@
+{
+  "zones": [
+    {
+      "name": "Panels",
+      "refLum": 0.2018,
+      "coverage": 0.0862,
+      "meanLinear": [
+        0.1894,
+        0.2044,
+        0.2126
+      ]
+    },
+    {
+      "name": "Navy",
+      "refLum": 0.0169,
+      "coverage": 0.2376,
+      "meanLinear": [
+        0.0127,
+        0.0172,
+        0.0257
+      ]
+    },
+    {
+      "name": "Leather",
+      "refLum": 0.1098,
+      "coverage": 0.059,
+      "meanLinear": [
+        0.212,
+        0.086,
+        0.0448
+      ]
+    },
+    {
+      "name": "Sole",
+      "refLum": 0.689,
+      "coverage": 0.0523,
+      "meanLinear": [
+        0.6977,
+        0.6952,
+        0.6026
+      ]
+    }
+  ]
+}

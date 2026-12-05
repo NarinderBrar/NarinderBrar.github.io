@@ -1,0 +1,81 @@
+﻿"Playlist Title","Playlist URL","Playlist ID",Position,"Video Title","Video URL","Video ID","Channel Name","Date Added to Playlist","Video Publish Date",Duration,Views,Description,"Thumbnail URL","Availability Status"
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,0,"RobotLens now speaks both ROS 2 and Zenoh 🤖⚡",https://www.youtube.com/watch?v=zETNqGK-BZM,zETNqGK-BZM,"Narinder Pal Singh",2026-10-20T10:28:57Z,2026-10-20T10:28:11Z,00:51,44,"ROS 2 is the backbone of modern robotics, and RobotLens fully supports it, with Gazebo, Nav2, EasyNavigation and MoveIt workflows.
+
+But robots are moving onto Wi-Fi, edge devices and the cloud, where DDS discovery and multicast often struggle. 
+
+That's where Zenoh shines:
+✅ Lightweight discovery that scales to many robots
+✅ Works across Wi-Fi, NAT and the cloud through routers
+✅ Small footprint, down to microcontrollers
+✅ Publish/subscribe and queries in one protocol
+✅ No ROS installation required to join
+
+So I integrate Zenoh into RobotLens as a first-class communication backend, alongside ROS 2. It brings another way to connect, inspect and control robotics systems inside the same development environment: you work with native Zenoh concepts (publishers, subscribers, queryables, liveliness and sessions) while viewing the robot and its data.
+
+Pick the right backend per project:
+🔹 ROS 2 + Gazebo or MuJoCo for the full ROS ecosystem
+🔹 Zenoh + in-process MuJoCo for a lean, ROS-free setup
+
+🧭 I've also open-sourced Zenoh Motion Stacks: native Zenoh navigation and manipulation for mobile robots and arms, with no ROS dependency. 
+👉 https://lnkd.in/gxa46quR
+
+In our warehouse test, five robots navigated at the same time over native Zenoh using Zenoh Motion Stacks, with LiDAR obstacle avoidance on. All five reached their goals within 47 seconds, inside a 15 cm tolerance, with no ROS process running.
+
+hashtag#Robotics hashtag#ROS2 hashtag#Zenoh hashtag#OpenSource hashtag#Simulation hashtag#MuJoCo hashtag#Gazebo hashtag#AutonomousRobots hashtag#RobotLens",https://i.ytimg.com/vi/zETNqGK-BZM/hqdefault.jpg,available
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,1,"🦆 Teaching Microduck to Balance — with RobotLens!",https://www.youtube.com/watch?v=BwFGRrJkLpk,BwFGRrJkLpk,"Narinder Pal Singh",2026-10-13T11:42:35Z,2026-10-13T11:42:20Z,00:27,"1,355","With the new RobotLens RL Cockpit, Microduck learns to balance on a wooden plank resting on a 4 cm rolling ball!
+
+⚙️ Using GPU-accelerated physics across 1,024 parallel environments, 
+
+RobotLens lets you monitor training progress, visualize learning in real time, and debug robot behavior — all in one connected workspace.
+
+#RobotLens #Microduck #Robotics #ReinforcementLearning #Simulation #MuJoCo #ROS",https://i.ytimg.com/vi/BwFGRrJkLpk/hqdefault.jpg,available
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,2,"Title:EasyNav in RobotLens | ROS 2 Navigation with Nav2 & EasyNav",https://www.youtube.com/watch?v=NsrIqSO_ks8,NsrIqSO_ks8,"Narinder Pal Singh",2026-10-13T11:40:33Z,2026-10-09T06:31:34Z,00:33,71,"RobotLens now lets you choose between Nav2 and EasyNav as the navigation backend for each robot. 🧭
+
+In this demo:
+✅ Configure and launch EasyNav
+✅ Visualize perception and planned paths in 3D
+✅ Send navigation goals and watch the robot navigate
+
+Different navigation stacks. The same connected workflow.
+
+A special thanks to Francisco Martín Rico for encouraging the integration of EasyNav into RobotLens, and to the EasyNavigation team for their inspiring work! 🙌
+
+Explore RobotLens: https://robotlens.dev
+Explore EasyNav: https://easynavigation.github.io
+
+#ROS2 #RobotLens #EasyNavigation #Nav2 #Robotics",https://i.ytimg.com/vi/NsrIqSO_ks8/hqdefault.jpg,available
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,3,"RobotLens : Motion Planning with Nav2",https://www.youtube.com/watch?v=_g4g1YwPc4w,_g4g1YwPc4w,"Narinder Pal Singh",2026-10-13T11:40:33Z,2026-09-02T12:36:49Z,01:17,43,"𝗥𝗼𝗯𝗼𝘁𝗟𝗲𝗻𝘀: 𝗖𝗹𝗶𝗰𝗸, 𝗰𝗹𝗶𝗰𝗸, 𝗰𝗹𝗶𝗰𝗸 — 𝗮𝗻𝗱 𝘁𝗵𝗲 𝗿𝗼𝗯𝗼𝘁 𝗶𝘀 𝗻𝗮𝘃𝗶𝗴𝗮𝘁𝗶𝗻𝗴. ⚡
+
+Navigation in ROS 2 involves a lot of moving pieces. What if most of it could be handled in just a few clicks?
+
+I’ve been simplifying the Nav2 workflow — from simulation and quick setup to costmaps, path planning, missions, and debugging, all in one place.
+
+And when the robot doesn’t follow the plan, Path Intelligence lets you go back in time, inspect deviation and errors, and replay what happened with a ghost robot.
+
+Easier to get started for beginners. Less repetitive setup and boilerplate for experienced ROS developers.
+
+http://robotlens.dev/
+
+#RobotLens #ROS2 #Nav2 #Robotics #AutonomousNavigation",https://i.ytimg.com/vi/_g4g1YwPc4w/hqdefault.jpg,available
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,4,"RobotLens integration MuJoCo",https://www.youtube.com/watch?v=4s3S02RaaD4,4s3S02RaaD4,"Narinder Pal Singh",2026-10-13T11:40:33Z,2026-08-26T04:01:38Z,00:31,87,"Robotics isn't always rigid.
+
+Different robots—and different problems—demand different simulation environments.
+
+Just wrapped up MuJoCo integration in RobotLens, joining Gazebo as another supported simulation backend.
+
+RobotLens can now easily switch between Gazebo and MuJoCo while keeping the same visualization and debugging workflow.
+
+URDF works across both backends, with native SDF for Gazebo and MJCF for MuJoCo*.
+
+robotlens.dev
+
+#RobotLens #MuJoCo #Gazebo #ROS2 #Robotics #simulation #RoboticsSoftware #WorldHumanoidRobotGames #HumanoidRobot #FutureTech #RobotRace #EmbodiedAI",https://i.ytimg.com/vi/4s3S02RaaD4/hqdefault.jpg,available
+RobotLens,https://www.youtube.com/playlist?list=PLNVRrfh5q7Zo,PLNVRrfh5q7Zo,5,RobotLens,https://www.youtube.com/watch?v=4fR91bKBVQo,4fR91bKBVQo,"Narinder Pal Singh",2026-10-13T11:40:33Z,2026-08-26T03:55:28Z,01:01,31,"**Introducing RobotLens — One Workspace for ROS 2**
+
+RobotLens is a native, GPU-accelerated workspace built to make ROS 2 development more connected, visual, and easier to debug.
+
+Robotics development often means jumping between terminals, visualizers, graphs, logs, simulators, navigation tools, and motion-planning workflows. RobotLens brings these workflows into one engineering workspace and connects their context.
+
+🌐 robotlens.dev
+
+#RobotLens #ROS2 #ROS #Robotics #RobotDevelopment #Gazebo #MuJoCo #RoboticsSoftware #WorldHumanoidRobotGames #HumanoidRobot #FutureTech #RobotRace #EmbodiedAI",https://i.ytimg.com/vi/4fR91bKBVQo/hqdefault.jpg,available
