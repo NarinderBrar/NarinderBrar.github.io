@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car Studio — 3D Car Configurator</title>
+  <meta name="description" content="Interactive 3D car configurator: paint, rims and interior, driver and passenger views, opening doors and an exploded view. Built with three.js.">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "../site/vendor/three/three.module.min.js", "three/addons/": "../site/vendor/three/addons/" } }
+  </script>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="watermark" aria-hidden="true"></div>
+  <canvas id="stage" aria-label="3D car viewer. Drag to rotate, scroll to zoom."></canvas>
+
+  <header class="top">
+    <div class="brand"><span class="dot"></span>Car Studio</div>
+    <div class="title">
+      <p id="car-kind" class="eyebrow"></p>
+      <h1 id="car-name"></h1>
+    </div>
+    <a class="back" href="../index.html">← Portfolio</a>
+  </header>
+
+  <!-- left: viewing modes + actions -->
+  <nav id="modes" class="rail" aria-label="Views and actions">
+    <button id="mode-orbit" class="mode" type="button" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M3 15.5V13l2.2-4.3A2 2 0 0 1 7 7.6h10a2 2 0 0 1 1.8 1.1L21 13v2.5a1 1 0 0 1-1 1h-1.2M5.2 16.5H4a1 1 0 0 1-1-1M8.8 16.5h6.4M3.5 12.5h17"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/></svg>
+      <span class="lbl">Exterior</span>
+    </button>
+    <button id="mode-driver" class="mode" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M3.8 10.5c2.6-.6 5.3-.9 8.2-.9s5.6.3 8.2.9M10.2 13.8 8 19.9M13.8 13.8l2.2 6.1"/></svg>
+      <span class="lbl">Driver</span>
+    </button>
+    <button id="mode-rear" class="mode" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M8 3.5h3.5a1.5 1.5 0 0 1 1.5 1.6L12.4 13H17a2 2 0 0 1 2 2v1.5H7.5a1.5 1.5 0 0 1-1.5-1.6L6.5 5A1.6 1.6 0 0 1 8 3.5ZM8.5 16.5 7.5 21M17 16.5l1 4.5"/></svg>
+      <span class="lbl">Rear seat</span>
+    </button>
+    <span class="rail-sep"></span>
+    <button id="doors" class="mode" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M5 20V9.5L10.5 4H19v16H5ZM5 11h14M15.5 14h1.5"/></svg>
+      <span class="lbl">Doors</span>
+    </button>
+    <button id="explode" class="mode" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M4 4l3 3M4 4h3.2M4 4v3.2M20 4l-3 3M20 4h-3.2M20 4v3.2M4 20l3-3M4 20h3.2M4 20v-3.2M20 20l-3-3M20 20h-3.2M20 20v-3.2"/></svg>
+      <span class="lbl">Explode</span>
+    </button>
+  </nav>
+
+  <!-- bottom: paint dock -->
+  <section id="dock" aria-label="Paint">
+    <div class="dock-head">
+      <span id="preset-name" class="dock-name"></span>
+      <span id="finish-name" class="dock-finish"></span>
+      <button id="build-toggle" class="build-toggle" type="button" aria-expanded="false" aria-controls="panel">Customise</button>
+    </div>
+    <div id="presets" class="paints" role="radiogroup" aria-label="Paint presets"></div>
+  </section>
+
+  <!-- right: build card -->
+  <aside id="panel" aria-label="Build">
+    <p class="eyebrow">Your build</p>
+    <div class="rows">
+      <div class="row"><label for="c-paint">Paint</label><code id="v-paint"></code><input type="color" id="c-paint"></div>
+      <div class="row finish-row">
+        <span>Finish</span>
+        <div id="finish" class="segmented" role="radiogroup" aria-label="Paint finish"></div>
+      </div>
+      <div class="row"><label for="c-rims">Rims</label><code id="v-rims"></code><input type="color" id="c-rims"></div>
+      <div class="row"><label for="c-interior">Interior</label><code id="v-interior"></code><input type="color" id="c-interior"></div>
+    </div>
+    <button id="reset" class="ghost" type="button">Reset to original</button>
+    <p id="credit"></p>
+  </aside>
+
+  <nav id="switcher" aria-label="Choose car" hidden>
+    <button id="prev" class="arrow" type="button" aria-label="Previous car">‹</button>
+    <div id="car-list"></div>
+    <button id="next" class="arrow" type="button" aria-label="Next car">›</button>
+  </nav>
+
+  <div id="hotspots" aria-label="Car highlights"></div>
+
+  <div id="info" hidden role="dialog" aria-labelledby="info-title">
+    <div class="info-head">
+      <span id="info-num" class="info-num"></span>
+      <button id="info-close" class="info-x" type="button" aria-label="Close">×</button>
+    </div>
+    <h3 id="info-title"></h3>
+    <p id="info-text"></p>
+    <div class="info-foot">
+      <button id="info-action" class="pill" type="button" hidden></button>
+      <div class="info-nav">
+        <button id="info-prev" class="arrow" type="button" aria-label="Previous highlight">‹</button>
+        <button id="info-next" class="arrow" type="button" aria-label="Next highlight">›</button>
+      </div>
+    </div>
+  </div>
+
+  <p id="hint">Click a dot to explore · Drag to rotate<br>D doors · E explode</p>
+
+  <div id="loader" hidden>
+    <span class="spinner"></span><span id="loader-text">Loading…</span>
+    <span class="bar"><span id="loader-bar"></span></span>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

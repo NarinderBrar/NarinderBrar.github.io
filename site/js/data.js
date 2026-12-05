@@ -141,6 +141,22 @@ export const PROJECTS = [
     links: { video: YT + '2vjxlZmDbRA' },
   },
   {
+    id: 'shoe-studio', title: 'Sneaker Studio', cat: 'product', year: '2026',
+    tagline: 'A real-time 3D shoe configurator with an exploded view.',
+    stack: ['three.js', 'GLSL', 'JavaScript', 'Python'],
+    blurb: 'A browser configurator for four sneaker models. Switch shoes, apply colourway presets or recolour each part of the shoe; the models are single meshes with baked textures, so a build script derives per-part colour masks and a shader recolours them while keeping the original stitching and wear. The knit runner splits into its real components for an exploded view, and assembles itself as it fades in.',
+    img: 'projects/img/shoe-studio.jpg',
+    links: { live: 'shoes-app/' },
+  },
+  {
+    id: 'car-studio', title: 'Car Studio', cat: 'product', year: '2026',
+    tagline: 'A 3D car configurator: paint, rims, interior, doors and an exploded view.',
+    stack: ['three.js', 'WebGL', 'JavaScript', 'glTF'],
+    blurb: 'A browser configurator for a luxury SUV. Choose paint presets or set paint, finish (gloss, metallic, matte), rims and interior yourself, on a clear-coated physical paint material. Open the doors with the model\'s own animation, or explode the car into 89 parts, from body panels and seats to suspension and engine, with the doors still working.',
+    img: 'projects/img/car-studio.jpg',
+    links: { live: 'car-app/' },
+  },
+  {
     id: 'ar-car-config', img: 'projects/img/generated/ar-car-config.jpg', title: 'AR Car Configurator', cat: 'product',
     stack: ['Unity3D', 'Vuforia'],
     blurb: 'An augmented-reality car configurator built with Unity and Vuforia.',

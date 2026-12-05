@@ -1,0 +1,34 @@
+{
+  "zones": [
+    {
+      "name": "Leather",
+      "refLum": 0.1833,
+      "coverage": 0.7253,
+      "meanLinear": [
+        0.3409,
+        0.1474,
+        0.0731
+      ]
+    },
+    {
+      "name": "Sole",
+      "refLum": 0.1279,
+      "coverage": 0.1809,
+      "meanLinear": [
+        0.1467,
+        0.1243,
+        0.1091
+      ]
+    },
+    {
+      "name": "Suede",
+      "refLum": 0.0475,
+      "coverage": 0.0787,
+      "meanLinear": [
+        0.1122,
+        0.032,
+        0.0111
+      ]
+    }
+  ]
+}

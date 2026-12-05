@@ -1,4 +1,4 @@
-import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=perf-1';
+import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=configurators-1';
 import { initVideos } from './video-gallery.js?v=perf-3';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -21,8 +21,8 @@ const STAGES = [
     text: 'Built RobotLens, a native Vulkan ROS 2 workspace with an AI debugging agent, and Zenoh Motion Stacks, navigation and manipulation for mobile robots and arms with no ROS dependency. I also build real-time simulations and physics engines, from GPU batched physics and virtual sensors to synthetic training data for robot vision.' },
   { name: 'Spaces', title: 'Architecture & BIM', ids: ['snaptrude', 'splatshop', 'virtual-expo'],
     text: 'I build CAD and BIM tools that run in the browser. At Snaptrude I worked on the WebGPU migration and built multi-cut section planes, GPU outline selection, depth picking and parametric copies. I also create interactive walk-throughs of buildings and exhibitions, and turn real places into 3D with Gaussian splatting.' },
-  { name: 'Interactive', title: 'AR, VR, games & learning', ids: ['vr-drive', 'marta', 'wrapstudio'],
-    text: 'I have built 35+ AR, VR, simulation and gamified-learning apps: VR training simulators with custom hardware controllers, AR books that bring textbook diagrams to life, and mobile and multiplayer games. I also built Wrap Studio, a web configurator for wrapping vehicles and products with your own designs.' },
+  { name: 'Interactive', title: 'AR, VR, games & learning', ids: ['vr-drive', 'marta', 'wrapstudio', 'shoe-studio', 'car-studio'],
+    text: 'I have built 35+ AR, VR, simulation and gamified-learning apps: VR training simulators with custom hardware controllers, AR books that bring textbook diagrams to life, and mobile and multiplayer games. I also built Wrap Studio, a web configurator for wrapping vehicles and products with your own designs, and real-time 3D configurators for sneakers and cars.' },
   { name: 'Earth', title: 'Earth observation & space', ids: ['terrascope', 'terrasplat', 'passes'],
     text: 'I build geospatial and space software: TerraScope, a WebGPU explorer for live Sentinel-2 imagery and NDVI change; TerraSplat, which turns satellite images into 3D Gaussian-splat cities on a web globe; and a satellite pass explorer that finds every pass over any point on Earth, synchronised across map, table and timeline.' },
 ];

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sneaker Studio — 3D Shoe Configurator</title>
+  <meta name="description" content="Interactive 3D shoe showcase: switch models and try colourways in real time. Built with three.js.">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "../site/vendor/three/three.module.min.js", "three/addons/": "../site/vendor/three/addons/" } }
+  </script>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="watermark" aria-hidden="true"></div>
+  <canvas id="stage" aria-label="3D shoe viewer. Drag to rotate, scroll to zoom."></canvas>
+
+  <header class="top">
+    <div class="brand"><span class="dot"></span>Sneaker Studio</div>
+    <a class="back" href="../index.html">← Portfolio</a>
+  </header>
+
+  <aside id="panel">
+    <p class="eyebrow" id="shoe-kind"></p>
+    <h1 id="shoe-name"></h1>
+
+    <section id="explode-section" hidden>
+      <h2>Construction</h2>
+      <button id="explode" class="solid" type="button" aria-pressed="false">Explode view</button>
+    </section>
+
+    <section>
+      <h2>Colourway <span id="preset-name" class="muted"></span></h2>
+      <div id="presets" class="presets" role="radiogroup" aria-label="Colour presets"></div>
+    </section>
+
+    <section>
+      <h2>Customise</h2>
+      <div id="zones" class="zones"></div>
+      <button id="reset" class="ghost" type="button">Reset to original</button>
+    </section>
+
+    <p id="credit"></p>
+  </aside>
+
+  <nav id="switcher" aria-label="Choose shoe">
+    <button id="prev" class="arrow" type="button" aria-label="Previous shoe">‹</button>
+    <div id="shoe-list"></div>
+    <button id="next" class="arrow" type="button" aria-label="Next shoe">›</button>
+  </nav>
+
+  <p id="hint">Drag to rotate · Scroll to zoom · ← → to switch</p>
+
+  <div id="loader" hidden><span class="spinner"></span><span id="loader-text">Loading…</span></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

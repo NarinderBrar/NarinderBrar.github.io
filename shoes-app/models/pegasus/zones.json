@@ -1,0 +1,44 @@
+{
+  "zones": [
+    {
+      "name": "Knit",
+      "refLum": 0.1381,
+      "coverage": 0.3124,
+      "meanLinear": [
+        0.139,
+        0.1366,
+        0.1499
+      ]
+    },
+    {
+      "name": "Midsole",
+      "refLum": 0.6971,
+      "coverage": 0.1679,
+      "meanLinear": [
+        0.7044,
+        0.6934,
+        0.7109
+      ]
+    },
+    {
+      "name": "Outsole",
+      "refLum": 0.2002,
+      "coverage": 0.0722,
+      "meanLinear": [
+        0.3661,
+        0.1608,
+        0.102
+      ]
+    },
+    {
+      "name": "Trim",
+      "refLum": 0.0145,
+      "coverage": 0.1954,
+      "meanLinear": [
+        0.0145,
+        0.0144,
+        0.0156
+      ]
+    }
+  ]
+}
