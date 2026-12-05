@@ -646,6 +646,8 @@ export const PROJECTS = [
 ];
 
 export const EXPERIENCE = [
+  { years: 'Jun 2026 – Present', role: 'Independent Software Engineer', org: 'RobotLens', where: 'Remote',
+    points: ['Native ROS 2 workspace in C++ and Vulkan', 'Virtual sensors, Nav2 / MoveIt / Gazebo, GPU batched physics', 'LensBot: AI debugging agent with a built-in MCP server'] },
   { years: 'Dec 2023 – Jun 2026', role: 'SDE II Graphics', org: 'Snaptrude', where: 'Remote',
     points: ['WebGPU rendering pipeline migration', 'GPU outline selection, Depth Picker', 'Parametric copy with lock gap, Groups', 'Multi-cut-plane POC, layers, multi-building'] },
   { years: 'Nov 2022 – Nov 2023', role: 'Graphics Engineer', org: 'PixCap', where: 'Remote',

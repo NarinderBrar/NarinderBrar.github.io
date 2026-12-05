@@ -35,8 +35,7 @@ main, .nav, .foot { position: relative; z-index: 1; }
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 20;
   display: flex; align-items: center; gap: 24px; padding: 14px var(--pad);
-  background: linear-gradient(#07080bdd, #07080b00);
-  backdrop-filter: blur(6px);
+  background: #07080b; border-bottom: 1px solid var(--line);
 }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; }
 .brand-mark {
@@ -249,7 +248,7 @@ main, .nav, .foot { position: relative; z-index: 1; }
 .tooltip em { color: var(--dim); font: normal 11px var(--mono); }
 
 /* experience */
-.experience { height: 420vh; position: relative; }
+.experience { height: 500vh; position: relative; }
 .exp-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; grid-template-columns: minmax(340px, 0.9fr) 1.1fr; }
 .exp-text { padding: clamp(80px, 12vh, 120px) var(--pad) 40px; display: flex; flex-direction: column; overflow: hidden; }
 .view-timeline { position: relative; height: 100%; }

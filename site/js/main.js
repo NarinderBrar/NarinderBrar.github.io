@@ -1,4 +1,4 @@
-import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=configurators-1';
+import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=robotlens-role-1';
 import { initVideos } from './video-gallery.js?v=perf-3';
 
 const $ = (s, r = document) => r.querySelector(s);

@@ -6,6 +6,15 @@ export const CV = {
   summary: 'Software engineer and technical artist with experience spanning real-time graphics, robotics, simulation, developer tools, games and AR/VR. I design rendering systems and interactive applications, take features from product requirements through implementation, and optimise performance-critical workflows. My work combines low-level graphics programming with practical experience in 3D production, research collaboration and mentoring.',
   experience: [
     {
+      role: 'Independent Software Engineer', org: 'RobotLens', location: 'Remote', dates: 'Jun 2026 – Present',
+      context: 'A native, local-first ROS 2 workspace for visualising, simulating and debugging robot systems.',
+      points: [
+        'Building RobotLens end to end in C++ and Vulkan: node topology, a 3D world for URDF, TF, point clouds, laser scans and occupancy grids, and PBR rendering.',
+        'Developing virtual sensors that publish to ROS topics, Nav2, MoveIt and Gazebo integration, and GPU batched physics.',
+        'Created LensBot, an AI debugging agent with a built-in MCP server, alongside 12 evidence-based health diagnostics and a bag timeline with plotting.',
+      ],
+    },
+    {
       role: 'SDE II Graphics', org: 'Snaptrude', location: 'Remote', dates: 'Dec 2023 – Jun 2026',
       context: 'Browser-based BIM, parametric modelling and real-time collaboration.',
       points: [
