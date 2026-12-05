@@ -20,8 +20,8 @@
     1,
     1
    ],
-   "map": "Metall1_c.jpg",
-   "normalMap": "Metall1_n.jpg",
+   "map": "Metall1_c.webp",
+   "normalMap": "Metall1_n.webp",
    "roughness": 0.496,
    "metalness": 1.0,
    "i32": false
@@ -36,7 +36,7 @@
     1,
     1
    ],
-   "map": "Trenie_C_c.jpg",
+   "map": "Trenie_C_c.webp",
    "roughness": 0.212,
    "metalness": 1.0,
    "i32": false
@@ -51,8 +51,8 @@
     1,
     1
    ],
-   "map": "Metall3_c.jpg",
-   "normalMap": "Metall3_n.jpg",
+   "map": "Metall3_c.webp",
+   "normalMap": "Metall3_n.webp",
    "roughness": 0.318,
    "metalness": 1.0,
    "i32": false
@@ -67,8 +67,8 @@
     1,
     1
    ],
-   "map": "Plastic1_c.jpg",
-   "normalMap": "Plastic1_n.jpg",
+   "map": "Plastic1_c.webp",
+   "normalMap": "Plastic1_n.webp",
    "roughness": 0.63,
    "metalness": 0.0,
    "i32": false
@@ -83,8 +83,8 @@
     1,
     1
    ],
-   "map": "Metall2_c.jpg",
-   "normalMap": "Metall2_n.jpg",
+   "map": "Metall2_c.webp",
+   "normalMap": "Metall2_n.webp",
    "roughness": 0.357,
    "metalness": 1.0,
    "i32": false
@@ -99,8 +99,8 @@
     1,
     1
    ],
-   "map": "Metall4_c.jpg",
-   "normalMap": "Metall4_n.jpg",
+   "map": "Metall4_c.webp",
+   "normalMap": "Metall4_n.webp",
    "roughness": 0.301,
    "metalness": 0.996,
    "i32": false
@@ -115,8 +115,8 @@
     1,
     1
    ],
-   "map": "plastic2_c.jpg",
-   "normalMap": "plastic2_n.jpg",
+   "map": "plastic2_c.webp",
+   "normalMap": "plastic2_n.webp",
    "roughness": 0.498,
    "metalness": 0.0,
    "i32": false
@@ -131,8 +131,8 @@
     1,
     1
    ],
-   "map": "plastic3_c.jpg",
-   "normalMap": "plastic3_n.jpg",
+   "map": "plastic3_c.webp",
+   "normalMap": "plastic3_n.webp",
    "roughness": 0.382,
    "metalness": 0.0,
    "i32": false
@@ -147,7 +147,7 @@
     1,
     1
    ],
-   "map": "Collector_c.jpg",
+   "map": "Collector_c.webp",
    "roughness": 0.298,
    "metalness": 0.997,
    "i32": false
@@ -162,8 +162,8 @@
     1,
     1
    ],
-   "map": "Metal_Paint_c.jpg",
-   "normalMap": "Metal_Paint_n.jpg",
+   "map": "Metal_Paint_c.webp",
+   "normalMap": "Metal_Paint_n.webp",
    "roughness": 0.157,
    "metalness": 0.324,
    "i32": false
@@ -178,8 +178,8 @@
     1,
     1
    ],
-   "map": "Filter_c.jpg",
-   "normalMap": "Filter_n.jpg",
+   "map": "Filter_c.webp",
+   "normalMap": "Filter_n.webp",
    "roughness": 0.298,
    "metalness": 0.0,
    "i32": false
@@ -208,8 +208,8 @@
     1,
     1
    ],
-   "map": "Procladka_c.jpg",
-   "normalMap": "Procladka_n.jpg",
+   "map": "Procladka_c.webp",
+   "normalMap": "Procladka_n.webp",
    "roughness": 0.525,
    "metalness": 1.0,
    "i32": false
@@ -224,8 +224,8 @@
     1,
     1
    ],
-   "map": "Remen_c.jpg",
-   "normalMap": "Remen_n.jpg",
+   "map": "Remen_c.webp",
+   "normalMap": "Remen_n.webp",
    "roughness": 0.506,
    "metalness": 0.0,
    "i32": false

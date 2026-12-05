@@ -25,8 +25,8 @@ export const PROJECTS = [
     tagline: 'See the whole robot system.',
     stack: ['C++', 'Vulkan', 'ROS 2', 'Zenoh', 'MuJoCo', 'Warp', 'MCP'],
     blurb: 'A native, local-first ROS 2 workspace: node topology, a Vulkan 3D world (URDF, TF, point clouds, laser scans, occupancy grids, PBR), virtual sensors that publish to ROS topics, Nav2 / MoveIt / Gazebo integration, GPU batched physics, a bag timeline with plotting, 12 evidence-based health diagnostics and LensBot, an AI debugging agent with a built-in MCP server.',
-    img: 'projects/img/robotlens.png',
-    thumb: 'projects/img/robotlens.png',
+    img: 'projects/img/robotlens.webp',
+    thumb: 'projects/img/robotlens-thumb.webp',
     imageFit: 'contain',
     links: { site: 'https://robotlens.dev', deck: 'projects/robotlens.html', downloads: GH + 'RobotLens-Releases', examples: GH + 'RobotLens-Projects' },
   },
@@ -35,8 +35,8 @@ export const PROJECTS = [
     tagline: 'Gaussian splats, sorted and edited in the browser.',
     stack: ['WebGPU', 'WGSL', 'TypeScript', 'Babylon.js'],
     blurb: 'A WebGPU Gaussian Splat engine: EWA projection, GPU radix depth sort, tile-based rendering, hierarchical LOD streaming with chunked spatial partitioning, and compute-driven picking with point, marquee, lasso, transform and paint editing tools.',
-    img: 'projects/img/splatshop.png',
-    thumb: 'projects/img/splatshop.png',
+    img: 'projects/img/splatshop.webp',
+    thumb: 'projects/img/splatshop-thumb.webp',
     imageFit: 'contain',
     links: { deck: 'projects/splatshop.html', code: GH + 'SplatShop' },
   },
@@ -46,7 +46,7 @@ export const PROJECTS = [
     stack: ['WebGPU', 'WGSL', 'TypeScript', 'Babylon.js'],
     blurb: 'Compute-shader ray tracing with an SAH BVH, PBR shading, reflections, refraction, soft shadows, AO and progressive path tracing, plus temporal accumulation, TAA, checkerboard rendering and FSR upscaling. Plugs into any Babylon.js scene in three lines.',
     img: 'projects/img/webray.jpg',
-    links: { deck: 'projects/webray.html', code: GH + 'WebRay' },
+    links: { live: 'webray/', deck: 'projects/webray.html', code: GH + 'WebRay' },
   },
   {
     id: 'terrasplat', title: 'TerraSplat', cat: 'geo', featured: true,
@@ -115,7 +115,7 @@ export const PROJECTS = [
   // ---------- Industry ----------
   {
     id: 'snaptrude', title: 'Snaptrude (BIM)', cat: 'product', year: '2023–26', org: 'SDE II Graphics',
-    img: 'projects/img/snaptrude.png',
+    img: 'projects/img/snaptrude.webp',
     stack: ['WebGPU', 'WebGL', 'Babylon.js', 'React'],
     blurb: 'Browser-based BIM. Worked on the WebGPU pipeline migration, a multi-cut-plane POC, layers, underlays and multi-building scenes. Built GPU outline selection, the Depth Picker for dense scenes, constraint-driven parametric copy, and Groups, and refactored the labels, materials and copy-tool systems.',
     links: { site: 'https://www.snaptrude.com' },
@@ -371,8 +371,8 @@ export const PROJECTS = [
       "MuJoCo"
     ],
     blurb: "A collection of runnable RobotLens projects for simulation and robotics workflows. Each example keeps its scene and assets together and provides a Python quickstart that checks prerequisites, opens the project, runs its scenario and records evidence. A batch runner executes selected examples and produces per-project reports.",
-    img: 'projects/img/robotlens.png',
-    thumb: 'projects/img/robotlens.png',
+    img: 'projects/img/robotlens.webp',
+    thumb: 'projects/img/robotlens-thumb.webp',
     imageFit: 'contain',
     links: {
       code: "https://github.com/NarinderBrar/RobotLens-Projects",

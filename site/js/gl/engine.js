@@ -5,6 +5,7 @@
 // time, so the hero can fly the parts in one by one and join them into the engine.
 
 import * as THREE from 'three';
+import { fetchBin } from './bin.js';
 
 // Parts compose together: every part's assembly start is scaled by STAGGER (0 = all at once,
 // 1 = one by one in the bottom-up order baked by make_engine.py).
@@ -13,7 +14,7 @@ const STAGGER = 0;
 const URL_BIN = new URL('../../models/engine/points.bin', import.meta.url);
 
 export async function loadEngine() {
-  const buf = await (await fetch(URL_BIN)).arrayBuffer();
+  const buf = await fetchBin(URL_BIN.href);
   const dv = new DataView(buf);
   const n = dv.getUint32(0, true), parts = dv.getUint32(4, true);
   const lo = [0, 1, 2].map((k) => dv.getFloat32(8 + k * 4, true));
@@ -117,7 +118,7 @@ export function studioEnv(renderer) {
 export async function loadEngineMesh(shared, renderer, info) {
   const [meta, bin] = await Promise.all([
     fetch(new URL('mesh.json', BASE)).then((r) => r.json()),
-    fetch(new URL('mesh.bin', BASE)).then((r) => r.arrayBuffer()),
+    fetchBin(new URL('mesh.bin', BASE).href),
   ]);
   const lo = meta.min, hi = meta.max;
   const root = new THREE.Group();

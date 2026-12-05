@@ -1,4 +1,4 @@
-// Earth stage: a particle globe in Natural Earth II colours (public domain, site/models/globe/earth.jpg)
+// Earth stage: a particle globe in Natural Earth II colours (public domain, site/models/globe/earth.webp)
 // with real satellites. Orbits come live from CelesTrak's GP API (OMM JSON, cached for 12 h; the
 // elements baked in below are the fallback) and are propagated in the browser: two-body Kepler plus
 // J2 drift of the node and perigee, which holds to a few km over a day, plenty at this scale.
@@ -24,7 +24,7 @@ const unit = (lat, lon) => {
 
 export async function loadEarth() {
   const img = new Image();
-  img.src = new URL('../../models/globe/earth.jpg', import.meta.url).href;
+  img.src = new URL('../../models/globe/earth.webp', import.meta.url).href;
   await img.decode();
   const c = document.createElement('canvas'); c.width = 1024; c.height = 512;
   const g = c.getContext('2d', { willReadFrequently: true });

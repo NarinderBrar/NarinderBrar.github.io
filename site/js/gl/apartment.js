@@ -4,6 +4,7 @@
 // Meshes are drawn with their baked V-Ray textures (unlit) below a section plane `uCut` (metres);
 // a glowing outline marks where the plane slices the geometry.
 import * as THREE from 'three';
+import { fetchBin } from './bin.js';
 
 const BASE = new URL('../../models/apartment/', import.meta.url);
 const toSRGB = (c) => (c <= 0.0031308 ? c * 12.92 : 1.055 * Math.pow(c, 1 / 2.4) - 0.055);
@@ -11,8 +12,8 @@ const toSRGB = (c) => (c <= 0.0031308 ? c * 12.92 : 1.055 * Math.pow(c, 1 / 2.4)
 export async function loadApartment(shared, anisotropy = 8) {
   const [meta, bin, pts] = await Promise.all([
     fetch(new URL('mesh.json', BASE)).then((r) => r.json()),
-    fetch(new URL('mesh.bin', BASE)).then((r) => r.arrayBuffer()),
-    fetch(new URL('points.bin', BASE)).then((r) => r.arrayBuffer()),
+    fetchBin(new URL('mesh.bin', BASE).href),
+    fetchBin(new URL('points.bin', BASE).href),
   ]);
   const lo = meta.min, hi = meta.max;
 

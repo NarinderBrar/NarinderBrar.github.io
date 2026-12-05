@@ -37,7 +37,7 @@ Mesh files compress poorly with gzip: `engine/mesh.bin` 2850 → 1840 KB (64%), 
 
 ## Plan
 
-### Phase 1: quick wins (high impact, low risk)
+### Phase 1: quick wins (high impact, low risk) — done 2026-12-05
 
 1. **Load each 3D stage only when needed.** Fetch the scan, room, engine and Earth data when the visitor
    scrolls within about one stage of them, instead of all at once. Visitors who don't scroll skip ~11 MB,
@@ -49,7 +49,18 @@ Mesh files compress poorly with gzip: `engine/mesh.bin` 2850 → 1840 KB (64%), 
 
 Expected result: the upfront download drops from 18.9 MB to roughly 1–1.5 MB, with no visual change.
 
-### Phase 2: smaller 3D files
+What was done:
+- `hero.js`: scan, room, engine and Earth data load on demand (`stageLoads` / `pumpStageLoads`):
+  nothing on the intro screen, then one stage after another once the visitor scrolls; a stage within
+  one stage-length starts at once.
+- `projects/img`: `robotlens`, `splatshop`, `snaptrude` PNGs (5.2 MB) → WebP at 1600 px (480 KB) plus
+  640 px `-thumb.webp` (85 KB); `og:image` → `robotlens-og.jpg` (156 KB).
+- `galaxy.js`: thumbnails load when `#map` is within 1.5 screens.
+- `video-wall.js` / `video-gallery.js`: the arch's 3D transforms made `loading="lazy"` fetch all 40 YouTube
+  thumbnails at page load (570 KB), and the hidden list view fetched 8 more. Both now set `src` only
+  when the wall is near or the list is shown.
+
+### Phase 2: smaller 3D files — done 2026-12-05
 
 4. **Compress the meshes better.** Use a mesh compression format such as meshopt (typically 3–4× smaller
    than the current quantised buffers). Update `site/tools/make_*.py` and the loaders together.
@@ -58,7 +69,23 @@ Expected result: the upfront download drops from 18.9 MB to roughly 1–1.5 MB, 
 6. **Use fewer font files.** The site loads 8 faces (Inter 400–800, JetBrains Mono 400–600); check which
    weights the CSS really uses and drop the rest (probably to 5).
 
-### Phase 3: smoother on slower devices
+What was done:
+- New `site/tools/pack_models.py`, run after the `make_*.py` tools. It converts model textures and the
+  Earth map to WebP (colour q85, normal maps q90; 3.35 MB → 1.4 MB), updates the `mesh.json`
+  references, and gzips every model binary to `*.bin.gz` (7.8 MB → 5.3 MB).
+- New `site/js/gl/bin.js` (`fetchBin`): fetches `<file>.gz` and unpacks it with the browser's
+  `DecompressionStream`, so it works whatever the server compresses. Used by the scan, room and engine loaders.
+- Model folder: 12 MB → 6.9 MB. Full-scroll download for the homepage: ~19.5 MB → 12.7 MB.
+- Not done, by choice:
+  - meshopt: texture coordinates span about −1500…2000, so 16-bit quantisation isn't safe, and
+    byte-plane or delta tricks gained under 5% on the point clouds. meshopt needs an npm encoder; it's the
+    next step if the meshes need to shrink further.
+  - Texture resolution kept at 2048 px: the walk-through looks at walls and floor up close.
+  - KTX2 needs the Basis encoder (an extra download and tool); revisit if GPU memory becomes a problem.
+  - Fonts: every requested weight is used (Inter 400/500/600/700/800, Mono 400/500/600), and browsers
+    download only the faces a page uses (~78 KB). No change.
+
+### Phase 3: smoother on slower devices — done 2026-12-05
 
 7. **Split the 274 ms startup task.** Compile shaders in the background (`renderer.compileAsync`) and build
    particle buffers in smaller pieces or in a worker.
@@ -67,7 +94,23 @@ Expected result: the upfront download drops from 18.9 MB to roughly 1–1.5 MB, 
 9. **Detect low-power devices.** Use `navigator.deviceMemory` / `hardwareConcurrency` to lower the
    particle count or turn on lite mode automatically.
 
-### Phase 4: other pages (lower priority)
+What was done:
+- Hero setup took 121 ms of the startup task (landscape 45 ms, flow and neural 31 ms, placeholder
+  shapes for later stages ~45 ms). The placeholders (scan, tower, engine, globe) now build in idle time
+  after the first frame (`fillPlaceholders`); `pumpStageLoads` forces them first, so real stage data is
+  never overwritten.
+- `Stage.start()` compiles every view's shaders with `renderer.compileAsync` before the first frame.
+  The separate ~65 ms first-frame compile task is gone.
+- `Stage.frame()`: when no 3D view is on screen, it clears the canvas once and then skips all GPU work
+  (verified: 0 clears in 2 s while reading the contact section).
+- Low-power devices (under 4 GB memory or under 4 cores, where the browser reports it) get the 42k
+  particle count and a 1.25× render resolution. Devices with 1 GB or less switch to lite mode unless
+  the visitor has chosen a mode. Not measurable on the test machine; the thresholds are deliberately
+  conservative so ordinary 4-core laptops keep the full effect.
+- Not done: building the landscape and particle buffers in a worker. What's left on the main thread is
+  needed for the first screen, and the remaining task is ~130 ms on desktop.
+
+### Phase 4: other pages (lower priority) — left as is, by plan
 
 10. `classic.html` uses the old template's Bootstrap and jQuery setup. It's an archive page; leave it as is.
 11. `kid-robotics/` is a separate app (1.2 MB bundle) and is outside this plan.
@@ -89,3 +132,5 @@ Re-check after each phase and record the result here:
 | Phase | First-load data | Requests | Blocking time | LCP | CLS |
 |---|---|---|---|---|---|
 | Baseline | 18.9 MB | 172 | ~240 ms | 128 ms | 0 |
+| After Phase 1 | 0.97 MB | 21 | ~160 ms | 60 ms | 0 |
+| After Phases 2–3 | 0.98 MB (full scroll 12.7 MB, was ~19.5 MB) | 21 | ~134 ms | 64 ms | 0 |

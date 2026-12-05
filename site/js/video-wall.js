@@ -46,6 +46,14 @@ export class VideoWall {
     this.observer = new ResizeObserver(() => this.resize());
     this.observer.observe(el);
     new IntersectionObserver(([entry]) => { this.inView = entry.isIntersecting; this.animate(); }).observe(el);
+    // Thumbnails get their src only when the wall is near: the 3D transforms give some cards huge
+    // projected boxes, so the browser's own loading="lazy" would fetch all of them at page load.
+    this.near = false;
+    const nearIO = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      nearIO.disconnect(); this.near = true; this.loadThumbs();
+    }, { rootMargin: '150% 0px' });
+    nearIO.observe(el);
     document.addEventListener('visibilitychange', () => { if (document.hidden) this.cancelMotion(); else this.animate(); });
     this.motionPreference.addEventListener('change', () => this.animate());
   }
@@ -72,7 +80,7 @@ export class VideoWall {
       card.style.margin = `${-h / 2}px 0 0 ${-w / 2}px`;
       card.style.transform = `rotateY(${node.yaw}deg) rotateX(${-node.pitch}deg) translateZ(calc(${-R}px + var(--pop, 0px)))`;
       card.setAttribute('aria-label', `Play ${video.title}, ${video.duration}`);
-      const image = document.createElement('img'); image.src = video.thumbnail; image.alt = '';
+      const image = document.createElement('img'); image.dataset.src = video.thumbnail; image.alt = '';
       image.loading = 'lazy'; image.decoding = 'async'; image.width = 480; image.height = 360;
       const caption = document.createElement('span'); caption.className = 'video-wall-caption'; caption.textContent = video.title;
       const tag = document.createElement('span'); tag.className = 'video-wall-tag';
@@ -88,6 +96,7 @@ export class VideoWall {
       this.scene.append(card);
       this.cards.push(card);
     }
+    if (this.near) this.loadThumbs();
     // Neon rails that trace the arch above and below the rows.
     const railPitch = (mid + 0.5) * rowStep + 1.2;
     for (let c = 0; c < columns; c++) {
@@ -100,6 +109,10 @@ export class VideoWall {
       }
     }
     this.select(this.selectedId);
+  }
+
+  loadThumbs() {
+    for (const img of this.scene.querySelectorAll('img[data-src]')) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
   }
 
   select(id) {

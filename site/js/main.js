@@ -1,5 +1,5 @@
-import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=project-thumbs-3';
-import { initVideos } from './video-gallery.js?v=video-arch-2';
+import { PROJECTS, CATEGORIES, EXPERIENCE, PUBLICATIONS, PATENTS, REMOTE_CONTRACTS, SKILLS } from './data.js?v=perf-1';
+import { initVideos } from './video-gallery.js?v=perf-3';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -15,8 +15,8 @@ const thumb = (p) => p.thumb || (THUMBS.has(p.id) ? `site/img/thumbs/${p.id}.jpg
 const STAGES = [
   { name: 'Flow', title: 'Tech art & VFX', ids: ['ornatrix', 'auto-rig', 'creature-rigs', 'pgimer', 'buddha'],
     text: 'I have spent 16 years making things move: simulation, rigging, look-dev and FX on animated films. I also write hair and rigging tools for Maya and Max.' },
-  { name: 'Topology', title: 'Every world is triangles', ids: ['robotlens', 'deepraster', 'zeecoengine', 'snaptrude', 'pixcap'],
-    text: 'I build 3D graphics engines, applications and interactive experiences for every platform using TypeScript, C++, OpenGL, WebGPU, WebGL, GLSL and WGSL. I built RobotLens, DeepRaster and ZeecoEngine, and worked at Snaptrude and PixCap as a graphics engineer.' },
+  { name: 'Topology', title: 'Every world is triangles', ids: ['robotlens', 'webray', 'deepraster', 'zeecoengine', 'snaptrude', 'pixcap'],
+    text: 'I build 3D graphics engines, applications and interactive experiences for every platform using TypeScript, C++, OpenGL, WebGPU, WebGL, GLSL and WGSL. I built RobotLens, WebRay, DeepRaster and ZeecoEngine, and worked at Snaptrude and PixCap as a graphics engineer.' },
   { name: 'Robotics', title: 'Robotics & perception', ids: ['robotlens', 'zenoh-motion', 'posegen', 'physics2d'],
     text: 'Built RobotLens, a native Vulkan ROS 2 workspace with an AI debugging agent, and Zenoh Motion Stacks, navigation and manipulation for mobile robots and arms with no ROS dependency. I also build real-time simulations and physics engines, from GPU batched physics and virtual sensors to synthetic training data for robot vision.' },
   { name: 'Spaces', title: 'Architecture & BIM', ids: ['snaptrude', 'splatshop', 'virtual-expo'],
@@ -61,8 +61,11 @@ function initBento() {
   $('#bento').innerHTML = featured.map((p, i) => {
     const c = CATEGORIES[p.cat];
     const t = thumb(p);
+    // the two large tiles span half the grid: offer the full image so they stay sharp (1600 px)
+    const big = i < 2 && p.img && p.img !== t
+      ? ` srcset="${t} 640w, ${p.img} 1600w" sizes="(max-width: 1100px) 100vw, 50vw"` : '';
     return `<article class="tile ${i < 2 ? 'tile-xl' : ''}" style="--c:${c.color}" data-open="${p.id}" tabindex="0" role="button" aria-label="${esc(p.title)}: open details">
-      <div class="tile-media">${t ? `<img class="${p.imageFit === 'contain' ? 'image-contain' : ''}" src="${t}" alt="" loading="lazy">` : `<div class="tile-proc"><span>${esc(p.title)}</span></div>`}</div>
+      <div class="tile-media">${t ? `<img class="${p.imageFit === 'contain' ? 'image-contain' : ''}" src="${t}"${big} alt="" loading="lazy" decoding="async">` : `<div class="tile-proc"><span>${esc(p.title)}</span></div>`}</div>
       <div class="tile-body">
         <p class="tile-cat">${c.label}${p.year ? ' · ' + p.year : ''}</p>
         <h3>${esc(p.title)}</h3>
@@ -234,11 +237,11 @@ function initLiteToggle() {
 // ---------------------------------------------------------------- 3D boot
 async function boot3D() {
   const [{ Stage, sectionProgress }, { HeroView, heroStage, heroProgressOf }, { GalaxyView }, { TimelineView }] = await Promise.all([
-    import('./gl/stage.js'), import('./gl/hero.js?v=spaces-cloud-6'), import('./gl/galaxy.js?v=project-thumbs-3'), import('./gl/timeline.js'),
+    import('./gl/stage.js?v=perf-2'), import('./gl/hero.js?v=perf-2'), import('./gl/galaxy.js?v=perf-1'), import('./gl/timeline.js'),
   ]);
   const stage = new Stage($('#gl'));
   heroMap = { stage: heroStage, progressOf: heroProgressOf };
-  const hero = stage.add(new HeroView($('[data-view="hero"]'), { mobile: stage.mobile }));
+  const hero = stage.add(new HeroView($('[data-view="hero"]'), { mobile: stage.mobile || stage.lowPower }));
   const tip = $('#tooltip');
   const galaxy = stage.add(new GalaxyView($('[data-view="map"]'), {
     projects: PROJECTS, categories: CATEGORIES, thumbs: THUMBS,

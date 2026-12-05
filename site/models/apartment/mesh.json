@@ -37,7 +37,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 216,
-   "tex": "00.jpg"
+   "tex": "00.webp"
   },
   {
    "name": "Material_39",
@@ -52,7 +52,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 113912,
-   "tex": "01.jpg"
+   "tex": "01.webp"
   },
   {
    "name": "Material_63",
@@ -109,7 +109,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 954532,
-   "tex": "02.jpg"
+   "tex": "02.webp"
   },
   {
    "name": "Material_60",
@@ -124,7 +124,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 956868,
-   "tex": "03.jpg"
+   "tex": "03.webp"
   },
   {
    "name": "plita_glass",
@@ -195,7 +195,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 1052644,
-   "tex": "04.jpg"
+   "tex": "04.webp"
   },
   {
    "name": "Material_43",
@@ -224,7 +224,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1173656,
-   "tex": "05.jpg"
+   "tex": "05.webp"
   },
   {
    "name": "Material_57",
@@ -239,7 +239,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1175292,
-   "tex": "06.jpg"
+   "tex": "06.webp"
   },
   {
    "name": "Material_59",
@@ -254,7 +254,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1175440,
-   "tex": "07.jpg"
+   "tex": "07.webp"
   },
   {
    "name": "Material_50",
@@ -269,7 +269,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1218076,
-   "tex": "08.jpg"
+   "tex": "08.webp"
   },
   {
    "name": "def_black",
@@ -298,7 +298,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1222068,
-   "tex": "09.jpg"
+   "tex": "09.webp"
   },
   {
    "name": "material_20",
@@ -327,7 +327,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1314928,
-   "tex": "10.jpg"
+   "tex": "10.webp"
   },
   {
    "name": "self_illum",
@@ -370,7 +370,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1373948,
-   "tex": "11.jpg"
+   "tex": "11.webp"
   },
   {
    "name": "ceramics",
@@ -413,7 +413,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 1496928,
-   "tex": "12.jpg"
+   "tex": "12.webp"
   },
   {
    "name": "Material_51",
@@ -428,7 +428,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1518548,
-   "tex": "13.jpg"
+   "tex": "13.webp"
   },
   {
    "name": "Material_56",
@@ -443,7 +443,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1585336,
-   "tex": "14.jpg"
+   "tex": "14.webp"
   },
   {
    "name": "mirror",
@@ -486,7 +486,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1609744,
-   "tex": "15.jpg"
+   "tex": "15.webp"
   },
   {
    "name": "Material_64",
@@ -501,7 +501,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1736372,
-   "tex": "16.jpg"
+   "tex": "16.webp"
   },
   {
    "name": "Material_45",
@@ -516,7 +516,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 1736440,
-   "tex": "17.jpg"
+   "tex": "17.webp"
   },
   {
    "name": "Material_41",
@@ -531,7 +531,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 1907136,
-   "tex": "18.jpg"
+   "tex": "18.webp"
   },
   {
    "name": "Material_35",
@@ -546,7 +546,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 1967788,
-   "tex": "19.jpg"
+   "tex": "19.webp"
   },
   {
    "name": "table",
@@ -645,7 +645,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2148460,
-   "tex": "20.jpg"
+   "tex": "20.webp"
   },
   {
    "name": "metall_light",
@@ -702,7 +702,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2262112,
-   "tex": "21.jpg"
+   "tex": "21.webp"
   },
   {
    "name": "Material_71",
@@ -717,7 +717,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2323060,
-   "tex": "22.jpg"
+   "tex": "22.webp"
   },
   {
    "name": "Material_70",
@@ -746,7 +746,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2326172,
-   "tex": "23.jpg"
+   "tex": "23.webp"
   },
   {
    "name": "Material_68",
@@ -761,7 +761,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2362624,
-   "tex": "24.jpg"
+   "tex": "24.webp"
   },
   {
    "name": "Material_36",
@@ -776,7 +776,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2399076,
-   "tex": "25.jpg"
+   "tex": "25.webp"
   },
   {
    "name": "Material_48",
@@ -791,7 +791,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 2420332,
-   "tex": "26.jpg"
+   "tex": "26.webp"
   },
   {
    "name": "black_plastic",
@@ -820,7 +820,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 2467904,
-   "tex": "27.jpg"
+   "tex": "27.webp"
   },
   {
    "name": "Material_55",
@@ -835,7 +835,7 @@
    "opacity": 1,
    "blend": false,
    "offset": 2559108,
-   "tex": "28.jpg"
+   "tex": "28.webp"
   },
   {
    "name": "Material_2125638305",
@@ -864,7 +864,7 @@
    "opacity": 1.0,
    "blend": false,
    "offset": 2683580,
-   "tex": "29.jpg"
+   "tex": "29.webp"
   }
  ]
 }

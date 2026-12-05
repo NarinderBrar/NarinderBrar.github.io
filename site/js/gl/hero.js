@@ -17,9 +17,10 @@
 import * as THREE from 'three';
 import { buildLandscape } from './landscape.js';
 import { buildDrone, turbo } from './drone.js';
-import { loadApartment } from './apartment.js';
-import { loadEngine, loadEngineMesh, SOLID_AT, SOLID_DUR } from './engine.js?v=engine-fade-4';
-import { loadEarth, genGlobe, buildSatellites, refreshElements, gmst, sunDir, packRGB, GLOBE_R, GLOBE_T, GLOBE_TILT, WARP } from './globe.js';
+import { loadApartment } from './apartment.js?v=perf-1';
+import { fetchBin } from './bin.js';
+import { loadEngine, loadEngineMesh, SOLID_AT, SOLID_DUR } from './engine.js?v=perf-1';
+import { loadEarth, genGlobe, buildSatellites, refreshElements, gmst, sunDir, packRGB, GLOBE_R, GLOBE_T, GLOBE_TILT, WARP } from './globe.js?v=perf-1';
 
 export const HERO_STAGES = 6;
 // The engine stage holds still for an extra stretch of scroll (ENGINE_DWELL stage-lengths): over that
@@ -127,7 +128,7 @@ function genScanPlaceholder(n, P) {
   }
 }
 async function loadScan(n, P, Nrm) {
-  const buf = await (await fetch(new URL('../../models/azumaya.bin', import.meta.url))).arrayBuffer();
+  const buf = await fetchBin(new URL('../../models/azumaya.bin', import.meta.url).href);
   const dv = new DataView(buf), m = dv.getUint32(0, true);
   const mn = [1, 2, 3].map((k) => dv.getFloat32(k * 4, true)), mx = [4, 5, 6].map((k) => dv.getFloat32(k * 4, true));
   const q = new Int16Array(buf, 28, m * 3), nq = new Int8Array(buf, 28 + m * 6, m * 3);
@@ -473,11 +474,8 @@ export class HeroView {
     genFlow(N, P[0], A);
     this.land = buildLandscape();
     genLandscapeTargets(N, P[1], A, this.land);
-    genScanPlaceholder(N, P[2]);
     const NRM = new Float32Array(N * 3);
-    genTower(N, P[3]);
     genNeural(N, P[4], B);
-    genEnginePlaceholder(N, P[5]);
     const E = new Float32Array(N * 4).fill(0);
     for (let i = 0; i < N; i++) { E[i * 4 + 3] = -10; B[i * 4 + 3] = 0x8899aa; }
     for (let i = 0; i < N; i++) R[i] = rnd();
@@ -495,14 +493,22 @@ export class HeroView {
     this.P2 = P[2]; this.N = N; this.scanReady = false;
     const C3 = new Float32Array(N * 3);
     for (let i = 0; i < N; i++) C3[i * 3] = packRGB(204, 204, 204);
-    genGlobe(N, P[6], C3, null);
     g.setAttribute('aC3', new THREE.BufferAttribute(C3, 3));
-    loadEarth().then((earth) => {
+    // Placeholder shapes for the later stages (~45 ms) are built after the first frame, when the
+    // browser is idle; pumpStageLoads() forces them first, so real stage data never gets overwritten.
+    this.fillPlaceholders = () => {
+      if (this.placeholdersDone) return;
+      this.placeholdersDone = true;
+      genScanPlaceholder(N, P[2]); genTower(N, P[3]); genEnginePlaceholder(N, P[5]); genGlobe(N, P[6], C3, null);
+      for (const a of ['p2', 'p3', 'p5', 'p6', 'aC3']) g.attributes[a].needsUpdate = true;
+    };
+    (self.requestIdleCallback || ((f) => setTimeout(f, 200)))(() => this.fillPlaceholders(), { timeout: 1500 });
+    const loadEarthStage = () => loadEarth().then((earth) => {
       genGlobe(N, P[6], C3, earth);
       g.attributes.p6.needsUpdate = true;
       g.attributes.aC3.needsUpdate = true;
     }).catch((e) => console.warn('earth load failed', e));
-    loadScan(N, P[2], NRM).then((yr) => {
+    const loadScanStage = () => loadScan(N, P[2], NRM).then((yr) => {
       this.u.uScanY.value.set(...yr); this.scanY = yr;
       g.attributes.p2.needsUpdate = true;
       g.attributes.aN.needsUpdate = true;
@@ -549,7 +555,7 @@ export class HeroView {
     ].map(([x, z]) => new THREE.Vector3(x, 1.55, z)), false, 'centripetal');
     this._eye = new THREE.Vector3(); this._ahead = new THREE.Vector3(); this._look = new THREE.Vector3();
     this.group.add(this.apt);
-    loadApartment(this.aptUni, stage.renderer.capabilities.getMaxAnisotropy()).then((a) => {
+    const loadApartmentStage = () => loadApartment(this.aptUni, stage.renderer.capabilities.getMaxAnisotropy()).then((a) => {
       this.apt.add(a.decode);
       const floorY = a.decode.position.y - a.height / 2;
       this.aptMinCut = floorY + a.height * 0.2;
@@ -565,7 +571,7 @@ export class HeroView {
     }).catch((e) => console.warn('apartment load failed', e));
     // Engine stage: the V6's parts (exploded offsets + assembly times) replace the placeholder block
     this.asmEnd = 5.1;
-    loadEngine().then((e) => {
+    const loadEngineStage = () => loadEngine().then((e) => {
       for (let i = 0; i < N; i++) {      // more particles than samples: reuse with a little jitter
         const j = i % e.count, jit = i < e.count ? 0 : 0.006;
         for (let k = 0; k < 3; k++) { P[5][i * 3 + k] = e.points[j * 3 + k] + gauss() * jit; }
@@ -585,6 +591,13 @@ export class HeroView {
         this.initLabels(labels);
       });
     }).catch((err) => console.warn('engine load failed', err));
+    // Stage data (~11 MB) is fetched on demand instead of at page load: nothing until the visitor
+    // starts scrolling the hero, then one stage after another; a stage within reach (fast scroll or
+    // a rail jump) starts at once. Until its data arrives each stage shows its procedural placeholder.
+    this.stageLoads = [
+      { at: 1.2, fn: loadScanStage }, { at: 2.2, fn: loadApartmentStage },
+      { at: 3.2, fn: loadEngineStage }, { at: 4.2, fn: loadEarthStage },
+    ];
     scene.add(this.group);
     // lights for the solid engine (every other hero material is unlit)
     // strong key, a cool rim from behind for the silhouette, and a low fill so the shadows stay deep
@@ -961,9 +974,20 @@ export class HeroView {
     }
   }
 
+  pumpStageLoads(s) {
+    if (s < 0.03) return;                                 // still on the intro screen
+    this.fillPlaceholders();
+    this.stageLoads.forEach((l, k) => {
+      if (l.started) return;
+      const prevDone = k === 0 || this.stageLoads[k - 1].done;
+      if (prevDone || s >= l.at - 1) { l.started = true; l.fn().finally(() => { l.done = true; }); }
+    });
+  }
+
   update(dt, t) {
     this.smooth += (this.progress - this.smooth) * Math.min(1, dt * 5);
     const { s, asm } = heroStage(this.smooth);
+    this.pumpStageLoads(s);
     const i = Math.min(Math.floor(s), HERO_STAGES - 1);
     const mix = i === 3 ? THREE.MathUtils.smoothstep(s - i, 0.34, 0.66) : THREE.MathUtils.smoothstep(s - i, 0.22, 0.78);
     const u = this.u;

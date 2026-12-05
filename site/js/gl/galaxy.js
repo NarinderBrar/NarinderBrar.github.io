@@ -98,6 +98,14 @@ export class GalaxyView {
     const cats = Object.keys(this.categories);
     const R = 10.5;
     const lineGeoPos = [], lineGeoCol = [];
+    // thumbnails (~2.5 MB) load only when the universe is about to scroll into view
+    const pendingThumbs = [];
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      for (const load of pendingThumbs.splice(0)) load();
+    }, { rootMargin: '150% 0px' });
+    io.observe(this.el);
 
     cats.forEach((key, ci) => {
       const cat = this.categories[key];
@@ -138,9 +146,12 @@ export class GalaxyView {
         tex.colorSpace = THREE.SRGBColorSpace;
         tex.anisotropy = 4;
         if (this.thumbs.has(p.id)) {
-          const img = new Image();
-          img.onload = () => { drawCard(ctx, p, cat.color, img); tex.needsUpdate = true; };
-          img.src = p.thumb || `site/img/thumbs/${p.id}.jpg`;
+          pendingThumbs.push(() => {
+            const img = new Image();
+            img.decoding = 'async';
+            img.onload = () => { drawCard(ctx, p, cat.color, img); tex.needsUpdate = true; };
+            img.src = p.thumb || `site/img/thumbs/${p.id}.jpg`;
+          });
         }
         const scale = p.featured ? 1.55 : 1;
         const mesh = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.2),

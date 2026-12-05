@@ -1,5 +1,5 @@
 import { VIDEO_PLAYLISTS } from './videos.js?v=video-section-6';
-import { VideoWall } from './video-wall.js?v=video-arch-2';
+import { VideoWall } from './video-wall.js?v=perf-1';
 
 export function initVideos() {
   const section = document.querySelector('#videos');
@@ -66,7 +66,7 @@ export function initVideos() {
       card.setAttribute('aria-pressed', String(video.id === selected.id));
       const media = document.createElement('span'); media.className = 'video-card-media';
       const image = document.createElement('img');
-      image.src = video.thumbnail; image.alt = ''; image.loading = 'lazy'; image.decoding = 'async';
+      image.dataset.src = video.thumbnail; image.alt = ''; image.loading = 'lazy'; image.decoding = 'async';
       image.width = 480; image.height = 360;
       const duration = document.createElement('span'); duration.className = 'video-duration'; duration.textContent = video.duration;
       media.append(image, duration);
@@ -79,6 +79,13 @@ export function initVideos() {
     }
     wall.render(matches, selected.id);
     updateCount(matches.length);
+    loadGrid();
+  };
+  // list thumbnails get their src only while the list view is shown (the browser fetches lazy
+  // images inside the hidden list too)
+  const loadGrid = () => {
+    if (mode !== 'list') return;
+    for (const img of grid.querySelectorAll('img[data-src]')) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
   };
   const updateCount = total => {
     more.hidden = mode === 'wall' || limit >= total;
@@ -117,6 +124,7 @@ export function initVideos() {
     }
     updateCount(videos.filter(v => !collection || v.collection === collection).length);
     if (mode === 'wall') wall.resize();
+    loadGrid();
   };
   for (const button of section.querySelectorAll('[data-video-mode]')) button.addEventListener('click', () => setMode(button.dataset.videoMode));
   section.querySelector('#video-wall-in').addEventListener('click', () => wall.zoom(1.15));
@@ -134,7 +142,8 @@ export function initVideos() {
     fullscreen.setAttribute('aria-label', document.fullscreenElement === wallElement ? 'Exit fullscreen' : 'View video wall fullscreen');
     wall.resize();
   });
+  // set the view first, so the hidden list's lazy thumbnails never start loading during the first render
+  setMode(mode);
   select(selected);
   render();
-  setMode(mode);
 }

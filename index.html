@@ -7,7 +7,7 @@
   <meta name="description" content="Graphics engineer and technical artist: WebGPU path tracing, Gaussian splatting, Vulkan robotics tools (RobotLens), BIM rendering at Snaptrude, 3D editors at PixCap, AR/VR, games and geospatial apps.">
   <meta property="og:title" content="Narinder Pal Singh · 3D Graphics Engineer & Technical Artist">
   <meta property="og:description" content="Renderers, robotics tools and interactive 3D, from WebGPU path tracers to a native ROS 2 workspace.">
-  <meta property="og:image" content="projects/img/robotlens.png">
+  <meta property="og:image" content="projects/img/robotlens-og.jpg">
   <meta name="theme-color" content="#07080b">
   <link rel="icon" href="assets/images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,10 +19,11 @@
     (function () {
       var saved = localStorage.getItem('np-lite');
       var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var tiny = navigator.deviceMemory !== undefined && navigator.deviceMemory <= 1;   // very low-end device
       var gl = false;
       try { var c = document.createElement('canvas'); gl = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) {}
       if (!gl) document.documentElement.classList.add('no-gl');
-      if (!gl || saved === '1' || (saved === null && reduce) || /[?&]lite\b/.test(location.search)) document.documentElement.classList.add('lite');
+      if (!gl || saved === '1' || (saved === null && (reduce || tiny)) || /[?&]lite\b/.test(location.search)) document.documentElement.classList.add('lite');
     })();
   </script>
   <script>
@@ -275,6 +276,6 @@
   </aside>
 
   <noscript><style>.hud,.rail,.scroll-hint,.view{display:none!important}.hero{height:auto}</style></noscript>
-  <script type="module" src="site/js/main.js?v=engine-fade-6"></script>
+  <script type="module" src="site/js/main.js?v=perf-6"></script>
 </body>
 </html>
