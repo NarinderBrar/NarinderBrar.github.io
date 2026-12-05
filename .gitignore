@@ -1,0 +1,6 @@
+# Raw source files (~460 MB). The website doesn't load them: the tools in site/tools/ convert them into
+# the small web-ready files the site does use (site/models/*, design/img/*), and those ARE committed.
+#   hero_models/     -> make_engine.py, make_scan.py, make_apartment.py, make_car.py -> site/models/
+#   Designing-Work/  -> make_design.py -> design/
+hero_models/
+Designing-Work/

@@ -1,0 +1,11 @@
+Model Information:
+* title:	V6 car engine with engine [MoreThem]
+* source:	https://sketchfab.com/3d-models/v6-car-engine-with-engine-morethem-7309cf5e6b07435c962f954513ca170e
+* author:	Blendoriano (https://sketchfab.com/Blendoriano)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "V6 car engine with engine [MoreThem]" (https://sketchfab.com/3d-models/v6-car-engine-with-engine-morethem-7309cf5e6b07435c962f954513ca170e) by Blendoriano (https://sketchfab.com/Blendoriano) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

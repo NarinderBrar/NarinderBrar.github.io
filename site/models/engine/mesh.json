@@ -1,0 +1,390 @@
+{
+ "min": [
+  -1.67162,
+  -0.75216,
+  -0.79996
+ ],
+ "max": [
+  1.67162,
+  0.75216,
+  0.79996
+ ],
+ "chunks": [
+  {
+   "name": "Metall1",
+   "verts": 42547,
+   "index": 135066,
+   "offset": 0,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Metall1_c.jpg",
+   "normalMap": "Metall1_n.jpg",
+   "roughness": 0.496,
+   "metalness": 1.0,
+   "i32": false
+  },
+  {
+   "name": "Trenie_C",
+   "verts": 2576,
+   "index": 7557,
+   "offset": 908340,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Trenie_C_c.jpg",
+   "roughness": 0.212,
+   "metalness": 1.0,
+   "i32": false
+  },
+  {
+   "name": "Metall3",
+   "verts": 18055,
+   "index": 41985,
+   "offset": 962096,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Metall3_c.jpg",
+   "normalMap": "Metall3_n.jpg",
+   "roughness": 0.318,
+   "metalness": 1.0,
+   "i32": false
+  },
+  {
+   "name": "Plastic1",
+   "verts": 4360,
+   "index": 14490,
+   "offset": 1316896,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Plastic1_c.jpg",
+   "normalMap": "Plastic1_n.jpg",
+   "roughness": 0.63,
+   "metalness": 0.0,
+   "i32": false
+  },
+  {
+   "name": "Metall2",
+   "verts": 47934,
+   "index": 136377,
+   "offset": 1411276,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Metall2_c.jpg",
+   "normalMap": "Metall2_n.jpg",
+   "roughness": 0.357,
+   "metalness": 1.0,
+   "i32": false
+  },
+  {
+   "name": "Metall4",
+   "verts": 9793,
+   "index": 29655,
+   "offset": 2403044,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Metall4_c.jpg",
+   "normalMap": "Metall4_n.jpg",
+   "roughness": 0.301,
+   "metalness": 0.996,
+   "i32": false
+  },
+  {
+   "name": "plastic2",
+   "verts": 3115,
+   "index": 7158,
+   "offset": 2609256,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "plastic2_c.jpg",
+   "normalMap": "plastic2_n.jpg",
+   "roughness": 0.498,
+   "metalness": 0.0,
+   "i32": false
+  },
+  {
+   "name": "plastic3",
+   "verts": 2560,
+   "index": 9258,
+   "offset": 2670300,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "plastic3_c.jpg",
+   "normalMap": "plastic3_n.jpg",
+   "roughness": 0.382,
+   "metalness": 0.0,
+   "i32": false
+  },
+  {
+   "name": "Collector",
+   "verts": 3114,
+   "index": 10935,
+   "offset": 2727216,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Collector_c.jpg",
+   "roughness": 0.298,
+   "metalness": 0.997,
+   "i32": false
+  },
+  {
+   "name": "Metal_Paint",
+   "verts": 2634,
+   "index": 7770,
+   "offset": 2795800,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Metal_Paint_c.jpg",
+   "normalMap": "Metal_Paint_n.jpg",
+   "roughness": 0.157,
+   "metalness": 0.324,
+   "i32": false
+  },
+  {
+   "name": "Filter",
+   "verts": 144,
+   "index": 384,
+   "offset": 2850852,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Filter_c.jpg",
+   "normalMap": "Filter_n.jpg",
+   "roughness": 0.298,
+   "metalness": 0.0,
+   "i32": false
+  },
+  {
+   "name": "Ceramic",
+   "verts": 261,
+   "index": 570,
+   "offset": 2853780,
+   "color": [
+    0.6995,
+    0.6936,
+    0.8
+   ],
+   "roughness": 0.299,
+   "metalness": 0.0,
+   "i32": false
+  },
+  {
+   "name": "Procladka",
+   "verts": 2792,
+   "index": 6297,
+   "offset": 2858840,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Procladka_c.jpg",
+   "normalMap": "Procladka_n.jpg",
+   "roughness": 0.525,
+   "metalness": 1.0,
+   "i32": false
+  },
+  {
+   "name": "Remen",
+   "verts": 264,
+   "index": 705,
+   "offset": 2913316,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "map": "Remen_c.jpg",
+   "normalMap": "Remen_n.jpg",
+   "roughness": 0.506,
+   "metalness": 0.0,
+   "i32": false
+  }
+ ],
+ "labels": [
+  {
+   "text": "Engine block",
+   "part": 12,
+   "at": [
+    1.1522,
+    -0.1939,
+    -0.1612
+   ],
+   "internal": false,
+   "delay": 0.0
+  },
+  {
+   "text": "Oil pan",
+   "part": 43,
+   "at": [
+    1.0927,
+    -0.6554,
+    0.0341
+   ],
+   "internal": false,
+   "delay": 0.162
+  },
+  {
+   "text": "Crankshaft",
+   "part": 27,
+   "at": [
+    0.7312,
+    -0.4275,
+    0.0131
+   ],
+   "internal": true,
+   "delay": 0.323
+  },
+  {
+   "text": "Pistons \u00d76",
+   "part": 36,
+   "at": [
+    0.7308,
+    -0.2677,
+    0.1801
+   ],
+   "internal": true,
+   "delay": 1.131
+  },
+  {
+   "text": "Connecting rods",
+   "part": 1,
+   "at": [
+    0.7323,
+    -0.4278,
+    -0.0284
+   ],
+   "internal": true,
+   "delay": 0.565
+  },
+  {
+   "text": "Cylinder head",
+   "part": 41,
+   "at": [
+    1.0084,
+    0.083,
+    0.4812
+   ],
+   "internal": false,
+   "delay": 2.1
+  },
+  {
+   "text": "Camshafts",
+   "part": 17,
+   "at": [
+    0.6466,
+    0.1045,
+    -0.4536
+   ],
+   "internal": true,
+   "delay": 2.342
+  },
+  {
+   "text": "Valve cover",
+   "part": 50,
+   "at": [
+    0.9805,
+    0.2352,
+    0.5681
+   ],
+   "internal": false,
+   "delay": 2.908
+  },
+  {
+   "text": "Exhaust manifold",
+   "part": 29,
+   "at": [
+    0.8559,
+    -0.1329,
+    0.7216
+   ],
+   "internal": false,
+   "delay": 0.727
+  },
+  {
+   "text": "Spark plugs",
+   "part": 33,
+   "at": [
+    0.9466,
+    -0.072,
+    0.5776
+   ],
+   "internal": false,
+   "delay": 2.262
+  },
+  {
+   "text": "Timing belt",
+   "part": 48,
+   "at": [
+    1.3741,
+    0.1545,
+    0.1418
+   ],
+   "internal": false,
+   "delay": 2.423
+  },
+  {
+   "text": "Crank pulley",
+   "part": 52,
+   "at": [
+    1.5694,
+    0.0654,
+    -0.0094
+   ],
+   "internal": false,
+   "delay": 3.312
+  },
+  {
+   "text": "Air filter",
+   "part": 32,
+   "at": [
+    1.0292,
+    0.6886,
+    0.0057
+   ],
+   "internal": false,
+   "delay": 3.796
+  },
+  {
+   "text": "Gearbox",
+   "part": 51,
+   "at": [
+    -1.2159,
+    -0.4051,
+    -0.0098
+   ],
+   "internal": false,
+   "delay": 0.242
+  }
+ ]
+}
