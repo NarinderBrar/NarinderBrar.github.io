@@ -99,6 +99,7 @@ function initMapUi(galaxy) {
   $('#chips').innerHTML = `<button type="button" class="chip on" data-cat="">All <i>${PROJECTS.length}</i></button>` +
     Object.entries(CATEGORIES).map(([k, c]) => `<button type="button" class="chip" data-cat="${k}" style="--c:${c.color}">${c.label} <i>${counts[k] || 0}</i></button>`).join('');
   $('#stat-projects').textContent = PROJECTS.length;
+  $('#stat-patents').textContent = PATENTS.length;
 
   $('#grid').innerHTML = PROJECTS.map((p) => {
     const c = CATEGORIES[p.cat];
