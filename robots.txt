@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narinderbrar.github.io/sitemap.xml
